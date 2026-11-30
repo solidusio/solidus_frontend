@@ -2,7 +2,7 @@
 
 module Spree
   module Frontend
-    VERSION = "4.10.0.dev"
+    VERSION = "4.9.1"
 
     def self.version
       VERSION
